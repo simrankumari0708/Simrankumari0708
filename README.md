@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Simran Kumari 👋
 
-<!--
-**simrankumari0708/Simrankumari0708** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Computer Science & Engineering (AI & ML) Student
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently learning Python and Machine Learning
+- 💻 Interested in Artificial Intelligence and Data Science
+- 📚 Exploring new technologies and improving my coding skills
+- 🚀 Working towards building real-world projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Python
+- C Programming
+- NumPy
+- Pandas
+- Matplotlib
+- SQL
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/simran-kumari-99b3863ab
+*Learning every day, growing with every project.*
